@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T03:35:03.555Z",
+  "syncedAt": "2026-11-30T15:51:54.784Z",
   "courses": [
     {
       "id": "e36a3d8b-2ed2-4625-b811-4781e468a0a0",
@@ -51,9 +51,9 @@
       "day": "09.12.2026",
       "time": "18:00–19:30 (90 Min.)",
       "location": "Gagelweg",
-      "bookingStatus": "full",
+      "bookingStatus": "available",
       "price": "12,00 €",
-      "remainingSpots": 0,
+      "remainingSpots": 1,
       "sortOrder": 40,
       "startsOn": "2026-12-09"
     },
