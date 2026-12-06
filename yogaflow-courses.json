@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T04:04:52.740Z",
+  "syncedAt": "2026-12-06T13:46:28.945Z",
   "courses": [
     {
       "id": "662bbd67-7020-4409-bbff-111a0a5563b6",
@@ -81,7 +81,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
+      "remainingSpots": 4,
       "sortOrder": 60,
       "startsOn": "2027-01-06"
     },
@@ -123,7 +123,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
+      "remainingSpots": 4,
       "sortOrder": 90,
       "startsOn": "2027-01-13"
     },
@@ -165,7 +165,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
+      "remainingSpots": 4,
       "sortOrder": 120,
       "startsOn": "2027-01-27"
     },
@@ -193,7 +193,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
+      "remainingSpots": 4,
       "sortOrder": 140,
       "startsOn": "2027-02-03"
     },
@@ -221,7 +221,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 6,
+      "remainingSpots": 5,
       "sortOrder": 160,
       "startsOn": "2027-02-10"
     },
