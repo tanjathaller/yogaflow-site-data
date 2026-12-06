@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T13:46:28.945Z",
+  "syncedAt": "2026-12-06T21:59:43.318Z",
   "courses": [
     {
       "id": "662bbd67-7020-4409-bbff-111a0a5563b6",
@@ -9,9 +9,9 @@
       "day": "08.12.2026",
       "time": "18:00–19:30 (90 Min.)",
       "location": "Gagelweg, Neuss",
-      "bookingStatus": "available",
+      "bookingStatus": "full",
       "price": "12,00 €",
-      "remainingSpots": 1,
+      "remainingSpots": 0,
       "sortOrder": 10,
       "startsOn": "2026-12-08"
     },
