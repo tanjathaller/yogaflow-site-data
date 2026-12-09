@@ -1,20 +1,6 @@
 {
-  "syncedAt": "2026-12-08T16:58:49.093Z",
+  "syncedAt": "2026-12-09T02:48:24.017Z",
   "courses": [
-    {
-      "id": "662bbd67-7020-4409-bbff-111a0a5563b6",
-      "type": "internal",
-      "title": "Yoga am Dienstag",
-      "description": "Vinyasa für Fortgeschrittene",
-      "day": "08.12.2026",
-      "time": "18:00–19:30 (90 Min.)",
-      "location": "Gagelweg, Neuss",
-      "bookingStatus": "available",
-      "price": "12,00 €",
-      "remainingSpots": 2,
-      "sortOrder": 10,
-      "startsOn": "2026-12-08"
-    },
     {
       "id": "f51f658a-1f08-44d7-9619-470ee8be63bc",
       "type": "internal",
@@ -26,7 +12,7 @@
       "bookingStatus": "available",
       "price": "12,00 €",
       "remainingSpots": 2,
-      "sortOrder": 20,
+      "sortOrder": 10,
       "startsOn": "2026-12-09"
     },
     {
@@ -40,7 +26,7 @@
       "bookingStatus": "full",
       "price": "12,00 €",
       "remainingSpots": 0,
-      "sortOrder": 30,
+      "sortOrder": 20,
       "startsOn": "2026-12-15"
     },
     {
@@ -54,7 +40,7 @@
       "bookingStatus": "full",
       "price": "12,00 €",
       "remainingSpots": 0,
-      "sortOrder": 40,
+      "sortOrder": 30,
       "startsOn": "2026-12-16"
     },
     {
@@ -68,7 +54,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 6,
-      "sortOrder": 50,
+      "sortOrder": 40,
       "startsOn": "2027-01-05"
     },
     {
@@ -82,7 +68,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 2,
-      "sortOrder": 60,
+      "sortOrder": 50,
       "startsOn": "2027-01-06"
     },
     {
@@ -96,7 +82,7 @@
       "bookingStatus": "full",
       "price": "129,00 €",
       "remainingSpots": 0,
-      "sortOrder": 70,
+      "sortOrder": 60,
       "startsOn": "2027-01-10"
     },
     {
@@ -110,7 +96,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 7,
-      "sortOrder": 80,
+      "sortOrder": 70,
       "startsOn": "2027-01-12"
     },
     {
@@ -124,7 +110,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 2,
-      "sortOrder": 90,
+      "sortOrder": 80,
       "startsOn": "2027-01-13"
     },
     {
@@ -138,7 +124,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 6,
-      "sortOrder": 100,
+      "sortOrder": 90,
       "startsOn": "2027-01-19"
     },
     {
@@ -152,7 +138,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 7,
-      "sortOrder": 110,
+      "sortOrder": 100,
       "startsOn": "2027-01-26"
     },
     {
@@ -166,7 +152,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 2,
-      "sortOrder": 120,
+      "sortOrder": 110,
       "startsOn": "2027-01-27"
     },
     {
@@ -180,7 +166,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 7,
-      "sortOrder": 130,
+      "sortOrder": 120,
       "startsOn": "2027-02-02"
     },
     {
@@ -194,7 +180,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 2,
-      "sortOrder": 140,
+      "sortOrder": 130,
       "startsOn": "2027-02-03"
     },
     {
@@ -208,7 +194,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 7,
-      "sortOrder": 150,
+      "sortOrder": 140,
       "startsOn": "2027-02-09"
     },
     {
@@ -222,7 +208,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 3,
-      "sortOrder": 160,
+      "sortOrder": 150,
       "startsOn": "2027-02-10"
     },
     {
@@ -236,7 +222,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 5,
-      "sortOrder": 170,
+      "sortOrder": 160,
       "startsOn": "2027-02-16"
     },
     {
@@ -250,7 +236,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 6,
-      "sortOrder": 180,
+      "sortOrder": 170,
       "startsOn": "2027-02-23"
     }
   ]
