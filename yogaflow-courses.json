@@ -1,20 +1,6 @@
 {
-  "syncedAt": "2026-12-15T02:17:33.296Z",
+  "syncedAt": "2026-12-15T21:54:15.386Z",
   "courses": [
-    {
-      "id": "6c7d4883-c1a7-490d-abdb-e21443fa0c04",
-      "type": "internal",
-      "title": "Yoga am Dienstag",
-      "description": "Vinyasa für Fortgeschrittene",
-      "day": "15.12.2026",
-      "time": "18:00–19:30 (90 Min.)",
-      "location": "Gagelweg, Neuss",
-      "bookingStatus": "full",
-      "price": "12,00 €",
-      "remainingSpots": 0,
-      "sortOrder": 10,
-      "startsOn": "2026-12-15"
-    },
     {
       "id": "e2a7f8de-1fb6-41ad-ab72-3c5b3ad3d16c",
       "type": "internal",
@@ -25,8 +11,8 @@
       "location": "Gagelweg",
       "bookingStatus": "available",
       "price": "12,00 €",
-      "remainingSpots": 1,
-      "sortOrder": 20,
+      "remainingSpots": 2,
+      "sortOrder": 10,
       "startsOn": "2026-12-16"
     },
     {
@@ -39,8 +25,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
-      "sortOrder": 30,
+      "remainingSpots": 2,
+      "sortOrder": 20,
       "startsOn": "2027-01-05"
     },
     {
@@ -51,10 +37,10 @@
       "day": "06.01.2027",
       "time": "18:00–19:30 (90 Min.)",
       "location": "Neuss",
-      "bookingStatus": "available",
+      "bookingStatus": "full",
       "price": "13,00 €",
-      "remainingSpots": 1,
-      "sortOrder": 40,
+      "remainingSpots": 0,
+      "sortOrder": 30,
       "startsOn": "2027-01-06"
     },
     {
@@ -68,7 +54,7 @@
       "bookingStatus": "full",
       "price": "129,00 €",
       "remainingSpots": 0,
-      "sortOrder": 50,
+      "sortOrder": 40,
       "startsOn": "2027-01-10"
     },
     {
@@ -81,8 +67,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 4,
-      "sortOrder": 60,
+      "remainingSpots": 1,
+      "sortOrder": 50,
       "startsOn": "2027-01-12"
     },
     {
@@ -95,8 +81,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 2,
-      "sortOrder": 70,
+      "remainingSpots": 1,
+      "sortOrder": 60,
       "startsOn": "2027-01-13"
     },
     {
@@ -107,10 +93,10 @@
       "day": "19.01.2027",
       "time": "18:00–19:30 (90 Min.)",
       "location": "Neuss",
-      "bookingStatus": "available",
+      "bookingStatus": "full",
       "price": "13,00 €",
-      "remainingSpots": 3,
-      "sortOrder": 80,
+      "remainingSpots": 0,
+      "sortOrder": 70,
       "startsOn": "2027-01-19"
     },
     {
@@ -123,8 +109,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 6,
-      "sortOrder": 90,
+      "remainingSpots": 3,
+      "sortOrder": 80,
       "startsOn": "2027-01-26"
     },
     {
@@ -137,8 +123,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 2,
-      "sortOrder": 100,
+      "remainingSpots": 1,
+      "sortOrder": 90,
       "startsOn": "2027-01-27"
     },
     {
@@ -151,8 +137,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
-      "sortOrder": 110,
+      "remainingSpots": 2,
+      "sortOrder": 100,
       "startsOn": "2027-02-02"
     },
     {
@@ -166,7 +152,7 @@
       "bookingStatus": "available",
       "price": "13,00 €",
       "remainingSpots": 2,
-      "sortOrder": 120,
+      "sortOrder": 110,
       "startsOn": "2027-02-03"
     },
     {
@@ -179,8 +165,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
-      "sortOrder": 130,
+      "remainingSpots": 3,
+      "sortOrder": 120,
       "startsOn": "2027-02-09"
     },
     {
@@ -193,8 +179,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 3,
-      "sortOrder": 140,
+      "remainingSpots": 2,
+      "sortOrder": 130,
       "startsOn": "2027-02-10"
     },
     {
@@ -207,8 +193,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 4,
-      "sortOrder": 150,
+      "remainingSpots": 1,
+      "sortOrder": 140,
       "startsOn": "2027-02-16"
     },
     {
@@ -221,8 +207,8 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 5,
-      "sortOrder": 160,
+      "remainingSpots": 2,
+      "sortOrder": 150,
       "startsOn": "2027-02-23"
     }
   ]
