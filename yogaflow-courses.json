@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T21:54:15.386Z",
+  "syncedAt": "2026-12-16T09:55:07.229Z",
   "courses": [
     {
       "id": "e2a7f8de-1fb6-41ad-ab72-3c5b3ad3d16c",
@@ -11,7 +11,7 @@
       "location": "Gagelweg",
       "bookingStatus": "available",
       "price": "12,00 €",
-      "remainingSpots": 2,
+      "remainingSpots": 3,
       "sortOrder": 10,
       "startsOn": "2026-12-16"
     },
@@ -79,9 +79,9 @@
       "day": "13.01.2027",
       "time": "18:00–19:30 (90 Min.)",
       "location": "Neuss",
-      "bookingStatus": "available",
+      "bookingStatus": "full",
       "price": "13,00 €",
-      "remainingSpots": 1,
+      "remainingSpots": 0,
       "sortOrder": 60,
       "startsOn": "2027-01-13"
     },
@@ -121,9 +121,9 @@
       "day": "27.01.2027",
       "time": "18:00–19:30 (90 Min.)",
       "location": "Neuss",
-      "bookingStatus": "available",
+      "bookingStatus": "full",
       "price": "13,00 €",
-      "remainingSpots": 1,
+      "remainingSpots": 0,
       "sortOrder": 90,
       "startsOn": "2027-01-27"
     },
@@ -151,7 +151,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 2,
+      "remainingSpots": 1,
       "sortOrder": 110,
       "startsOn": "2027-02-03"
     },
@@ -179,7 +179,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 2,
+      "remainingSpots": 1,
       "sortOrder": 130,
       "startsOn": "2027-02-10"
     },
@@ -191,9 +191,9 @@
       "day": "16.02.2027",
       "time": "18:00–19:30 (90 Min.)",
       "location": "Neuss",
-      "bookingStatus": "available",
+      "bookingStatus": "full",
       "price": "13,00 €",
-      "remainingSpots": 1,
+      "remainingSpots": 0,
       "sortOrder": 140,
       "startsOn": "2027-02-16"
     },
@@ -207,7 +207,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 2,
+      "remainingSpots": 1,
       "sortOrder": 150,
       "startsOn": "2027-02-23"
     }
