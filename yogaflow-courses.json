@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T19:12:35.243Z",
+  "syncedAt": "2026-12-19T22:23:38.953Z",
   "courses": [
     {
       "id": "867da903-0a85-44fa-be6d-30353d2daab4",
@@ -95,7 +95,7 @@
       "location": "Neuss",
       "bookingStatus": "available",
       "price": "13,00 €",
-      "remainingSpots": 3,
+      "remainingSpots": 2,
       "sortOrder": 70,
       "startsOn": "2027-01-26"
     },
